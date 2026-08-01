@@ -9,6 +9,13 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 
 ---
 
+## 🏆 프로젝트 성과
+
+- 2026 광양만권HRD센터 AI+데이터 분석 실무 과정 프로젝트 평가 최우수상 수상
+- 개인 프로젝트
+
+---
+
 # 📖 프로젝트 소개
 
 기존 선풍기는 사용자가 직접 버튼을 눌러 풍량을 조절해야 하는 불편함이 있습니다.
@@ -19,12 +26,6 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 등록된 사용자만 지속적으로 추적하도록 구현했습니다.
 
 ---
-
-# Smart Fan Dashboard
-
-React + TypeScript 기반 AI 스마트 선풍기 프론트엔드 대시보드
-
-![대표 화면](images/power-on.png)
 
 # ⚙️ 시스템 동작
 
@@ -105,7 +106,7 @@ React + TypeScript 기반 AI 스마트 선풍기 프론트엔드 대시보드
 
 ---
 
-# 👨‍💻 담당 역할
+## 🙋 담당 역할
 
 프로젝트에서 프론트엔드(UI) 개발을 담당했습니다.
 
@@ -142,6 +143,40 @@ React + TypeScript 기반 AI 스마트 선풍기 프론트엔드 대시보드
 - Intel RealSense D415
 - Raspberry Pi
 - Arduino
+
+---
+
+# 📷 프로젝트 화면
+
+## 🔹 시스템 대기 (전원 OFF)
+
+시스템이 등록된 사용자를 기다리는 대기 화면입니다.
+
+<img src="images/power-off.png" width="800">
+
+---
+
+## 🔹 얼굴 인식 후 기본 동작 (전원 ON)
+
+등록된 사용자의 얼굴을 인식하면 선풍기가 켜지고 수동 모드로 시작합니다.
+
+<img src="images/power-on.png" width="800">
+
+---
+
+## 🔹 수동 모드 (손 제스처 제어)
+
+수동 모드에서는 손가락 2개를 인식하여 풍량 2단으로 변경하는 모습을 보여줍니다.
+
+<img src="images/manual-mode.png" width="800">
+
+---
+
+## 🔹 자동 모드
+
+자동 모드에서는 사용자와의 거리에 따라 풍량이 자동으로 조절됩니다.
+
+<img src="images/auto-mode.png" width="800">
 
 ---
 
@@ -205,37 +240,3 @@ npm run dev
 - Flask 서버 구현
 - Arduino 제어
 - 하드웨어 제어
-
----
-
-# 📷 프로젝트 화면
-
-## 🔹 시스템 대기 (전원 OFF)
-
-시스템이 등록된 사용자를 기다리는 대기 화면입니다.
-
-<img src="images/power-off.png" width="800">
-
----
-
-## 🔹 얼굴 인식 후 기본 동작 (전원 ON)
-
-등록된 사용자의 얼굴을 인식하면 선풍기가 켜지고 수동 모드로 시작합니다.
-
-<img src="images/power-on.png" width="800">
-
----
-
-## 🔹 수동 모드 (손 제스처 제어)
-
-수동 모드에서는 손가락 2개를 인식하여 풍량 2단으로 변경하는 모습을 보여줍니다.
-
-<img src="images/manual-mode.png" width="800">
-
----
-
-## 🔹 자동 모드
-
-자동 모드에서는 사용자와의 거리에 따라 풍량이 자동으로 조절됩니다.
-
-<img src="images/auto-mode.png" width="800">
