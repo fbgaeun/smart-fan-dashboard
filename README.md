@@ -107,7 +107,7 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 주요 작업
 - React + TypeScript 기반 UI 개발
 - 스마트 선풍기 대시보드 화면 구현
-- Flask 서버와 데이터 연동
+- Flask 서버의 REST API를 통한 데이터 연동
 - 실시간 카메라 스트림 표시
 - 사용자 감지 상태 UI 구현
 - 자동·수동 모드 UI 구현
