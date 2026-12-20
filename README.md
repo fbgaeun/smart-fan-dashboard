@@ -100,7 +100,7 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 
 ---
 
-## 🙋 담당 역할
+# 🙋 담당 역할
 
 프로젝트에서 프론트엔드(UI) 개발을 담당했습니다.
 
@@ -123,10 +123,10 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 
 ## HMI 웹서버 접속 오류
 
-### 문제 상황
+## 문제 상황
 - 노트북에서는 웹페이지가 정상적으로 실행되었으나 HMI 단말기에서 접속 불가
 
-### 원인 분석 및 해결 과정
+## 원인 분석 및 해결 과정
 - IP 주소 및 TCP 포트 상태 확인
 - ping과 curl 명령어를 활용한 통신 상태 점검
 - 기기 간 통신은 정상이나 웹서버 접속이 불가능한 상태 확인
@@ -134,7 +134,7 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 - 특정 TCP 포트의 접속을 허용했으나 동일한 오류 발생
 - 방화벽의 앱 허용 설정에서 Node.js JavaScript Runtime의 개인 네트워크 통신 허용
 
-### 해결 결과
+## 해결 결과
 - Windows 방화벽을 활성화한 상태에서 HMI 정상 접속
 - 네트워크 연결 및 보안 설정에 따른 접속 오류 해결
 
@@ -142,7 +142,7 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 
 # 🛠️ 기술 스택
 
-### Frontend
+## Frontend
 
 - React
 - TypeScript
@@ -150,11 +150,11 @@ React + TypeScript 기반으로 개발한 AI 스마트 선풍기 프론트엔드
 - CSS
 - Fetch API
 
-### Backend (연동)
+## Backend (연동)
 
 - Flask
 
-### Hardware
+## Hardware
 
 - Intel RealSense D415
 - Raspberry Pi
